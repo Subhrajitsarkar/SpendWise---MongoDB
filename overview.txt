@@ -1,0 +1,22 @@
+                                        Expense Tracker:- 
+
+
+1)Signup page(front + back) with password hashing
+
+2)Login page(front + back)
+
+3)Expense page(add, get, delete) with user authentication
+
+4)Razorpay integration 
+
+5)premium a/c features (remove buy premium button & write 'You are a premium user now', show leaderboard, download expenses(dwnld feature will be added after deploying it on AWS))
+
+6) Add transaction functionality 
+
+7) forgot password, send email for reset password link, reset password
+
+8)Adding Dynamic pagination, short daily/weekly/monthly basis
+
+9)Deloy AWS
+
+10)CICD pipelines with Jenkins
